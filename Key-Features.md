@@ -1,3 +1,4 @@
+# 💡 Key Features:
 ## Extract test from images  
    ▶ enter text quickly and easily so providing convenience.  
   
