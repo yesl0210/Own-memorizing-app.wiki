@@ -1,5 +1,6 @@
 # 📝 Contents : 
 1. User can mark words that you want to remember.
+
 2. All sentences and words are entered directly by the user.
 3. The bookmark function within a category.  
    → You can easily check your progress in learning
