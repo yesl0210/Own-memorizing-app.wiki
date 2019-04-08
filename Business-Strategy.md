@@ -1,8 +1,9 @@
-# 💵 Business Strategy :
 You can download this app for free from the Android Market.
+
 And, We will place ads within the app.
 
-But, This app helps you study.
+
+### But, This app helps you study.
 
 ▶️  It would be very inconvenient if the ads were floating from time to time, memorizing or testing.
  
