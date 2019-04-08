@@ -1,5 +1,4 @@
-# 🎯 Target :
-Our target are People studying.
+### Our target are People studying.
 Among them, we are targeting people with the following characteristics.
 1. want to memorize words efficiently.
 2. want to check their learning level for themselves.
