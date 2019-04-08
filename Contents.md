@@ -1,4 +1,3 @@
-# 📝 Contents : 
 1. User can mark words that you want to remember.
 
 2. All sentences and words are entered directly by the user.
