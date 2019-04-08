@@ -1,5 +1,4 @@
-# ❤️ Motivation :
-We want make our own memorizing app that
+### We want make our own memorizing app that
 1. has memorizing sentences through blank.
 1. we can study words or sentences which we needs.  
 
